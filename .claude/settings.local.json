@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__filesystem__read_text_file",
+      "Bash(grep -E '\\\\.\\(json|env\\)$|config\\\\.\\(js|py|ts\\)$')",
+      "WebFetch(domain:www.virtualdj.com)",
+      "WebSearch",
+      "WebFetch(domain:virtualdj.com)",
+      "Read(//c/Users/jhanc/OneDrive/Documentos/VirtualDJ/**)",
+      "Read(//c/Users/jhanc/OneDrive/Documents/VirtualDJ/**)",
+      "Read(//c/Users/jhanc/Documents/**)",
+      "Read(//c/Users/jhanc/**)",
+      "Bash(mkdir -p \"C:/Users/jhanc/OneDrive/Desktop/my-modern-app/vdj-plugin/sdk\")",
+      "Bash(mkdir -p \"C:/Users/jhanc/OneDrive/Desktop/my-modern-app/vdj-plugin/src\")",
+      "Bash(mkdir -p \"C:/Users/jhanc/OneDrive/Documentos/VirtualDJ/Plugins64/General\")",
+      "Bash(python -c ' *)",
+      "Bash(python vdj_http_bridge.py)",
+      "Bash(curl -s http://127.0.0.1:3001/status)",
+      "Bash(kill %1)",
+      "Bash(wait)",
+      "Read(//c/Program Files/Microsoft Visual Studio//**)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft Visual Studio//**)",
+      "Bash(cmd.exe *)",
+      "mcp__vbox__vm_screenshot"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "filesystem"
+  ]
+}

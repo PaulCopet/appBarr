@@ -1,0 +1,2 @@
+◇ injecting env (0) from .env // tip: ⌘ enable debugging { debug: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000

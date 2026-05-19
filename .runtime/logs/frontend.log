@@ -1,0 +1,560 @@
+
+===== START 2026-04-11 12:20:05 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m367[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.9:[1m5173[22m/[39m
+
+===== START 2026-04-11 12:28:13 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m188[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.9:[1m5173[22m/[39m
+===== STOP 2026-04-11 12:28:15 =====
+
+===== START 2026-04-11 12:28:31 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m222[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.9:[1m5173[22m/[39m
+[2m3:00:07 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx[22m
+[2m3:00:11 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+
+===== START 2026-04-11 15:52:13 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m268[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.9:[1m5173[22m/[39m
+
+===== START 2026-04-11 15:53:54 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m212[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.9:[1m5173[22m/[39m
+
+===== START 2026-04-11 16:25:55 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m286[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.9:[1m5173[22m/[39m
+[2m4:34:27 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx[22m
+[2m4:34:30 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SelectedTrackModal.tsx[22m
+
+===== START 2026-04-11 22:19:36 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m811[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m11:41:35 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m11:41:38 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m11:41:43 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SearchPrompt.tsx[22m
+[2m11:41:52 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SongsTable.tsx[22m
+[2m11:41:52 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SelectedTrackModal.tsx[22m
+[2m11:42:44 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx[22m
+
+===== START 2026-04-12 09:17:18 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m312[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-12 10:35:21 =====
+
+===== START 2026-04-12 11:17:01 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m459[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-12 11:30:37 =====
+
+===== START 2026-04-12 11:30:51 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m339[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-12 11:47:03 =====
+
+===== START 2026-04-12 11:47:12 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m258[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-12 11:59:07 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m322[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-12 12:08:54 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m236[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-12 12:18:34 =====
+
+===== START 2026-04-12 12:18:40 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m245[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-12 13:10:07 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m393[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-12 13:20:22 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m301[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-12 13:24:54 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m232[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-12 20:38:20 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m329[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-15 14:29:54 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m426[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+[2m2:34:07 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/VirtualKeyboard.tsx[22m
+[2m2:37:23 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SearchPrompt.tsx[22m
+[2m2:37:32 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/VirtualKeyboard.tsx[22m
+[2m2:39:09 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SongsTable.tsx[22m
+[2m2:39:21 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/VirtualKeyboard.tsx[22m
+[2m2:39:30 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m2:39:43 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx[22m
+[2m2:43:04 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m2:43:15 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalOverlay.tsx[22m
+[2m2:43:26 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m2:43:37 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SearchPrompt.tsx[22m
+[2m2:44:24 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m2:45:20 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalOverlay.tsx[22m
+[2m2:46:29 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m2:46:39 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SearchPrompt.tsx[22m
+[2m2:46:50 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalOverlay.tsx[22m
+[2m2:48:47 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/StatusBar.tsx[22m
+[2m2:50:24 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/StatusBar.tsx[22m
+[2m2:52:23 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalHeader.tsx[22m
+[2m2:53:26 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalHeader.tsx[22m
+[2m2:55:57 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SongsTable.tsx[22m
+[2m2:57:40 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SongsTable.tsx[22m
+[2m2:59:45 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m2:59:56 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalOverlay.tsx[22m
+[2m3:01:23 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m3:02:39 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalOverlay.tsx[22m
+[2m3:02:39 p. m.[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Unexpected token
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/components/terminal/TerminalOverlay.tsx:13:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m13 │[0m }
+ [38;5;240m   │[0m ┬  
+ [38;5;240m   │[0m ╰── 
+[38;5;246m────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/src/components/terminal/TerminalOverlay.tsx[39m
+      at transformWithOxc (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:3720:19)
+      at TransformPluginContext.transform (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:3788:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:30048:51)
+      at async loadAndTransform (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:24177:26)
+      at async viteTransformMiddleware (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:24986:20)
+[2m3:02:40 p. m.[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Unexpected token
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/components/terminal/TerminalOverlay.tsx:13:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m13 │[0m }
+ [38;5;240m   │[0m ┬  
+ [38;5;240m   │[0m ╰── 
+[38;5;246m────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/src/components/terminal/TerminalOverlay.tsx[39m
+      at transformWithOxc (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:3720:19)
+      at TransformPluginContext.transform (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:3788:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:30048:51)
+      at async loadAndTransform (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:24177:26)
+      at async viteTransformMiddleware (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:24986:20)
+[2m3:02:40 p. m.[22m [31m[1m[vite][22m[39m [31mInternal server error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Unexpected token
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/components/terminal/TerminalOverlay.tsx:13:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m13 │[0m }
+ [38;5;240m   │[0m ┬  
+ [38;5;240m   │[0m ╰── 
+[38;5;246m────╯[0m
+[39m
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/src/components/terminal/TerminalOverlay.tsx[39m
+      at transformWithOxc (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:3720:19)
+      at TransformPluginContext.transform (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:3788:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:30048:51)
+      at async loadAndTransform (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:24177:26)
+      at async viteTransformMiddleware (file:///C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/node_modules/vite/dist/node/chunks/node.js:24986:20)
+[2m3:02:46 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Transform failed with 1 error:
+
+[31m[PARSE_ERROR] Error:[0m Unexpected token
+    [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m src/components/terminal/TerminalOverlay.tsx:13:1 [38;5;246m][0m
+    [38;5;246m│[0m
+ [38;5;246m13 │[0m }
+ [38;5;240m   │[0m ┬  
+ [38;5;240m   │[0m ╰── 
+[38;5;246m────╯[0m
+
+  Plugin: [35mvite:oxc[39m
+  File: [36mC:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/src/components/terminal/TerminalOverlay.tsx[39m
+[2m3:02:48 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalOverlay.tsx[22m
+[2m3:02:59 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+
+===== START 2026-04-15 15:50:49 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m468[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-15 16:16:42 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m397[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-15 17:59:30 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m525[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-15 19:56:20 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m540[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-15 22:05:31 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m247[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-16 07:37:23 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m540[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-16 07:38:15 =====
+
+===== START 2026-04-16 07:38:23 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m306[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-16 09:55:16 =====
+
+===== START 2026-04-16 11:18:03 =====
+[2m11:18:03 a. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m1057[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-16 11:35:20 =====
+
+===== START 2026-04-18 12:11:22 =====
+[2m12:11:23 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m937[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-18 12:12:56 =====
+
+===== START 2026-04-18 12:14:01 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m191[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-18 12:14:53 =====
+
+===== START 2026-04-18 12:14:58 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m198[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+===== STOP 2026-04-18 12:15:49 =====
+
+===== START 2026-04-18 12:16:00 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m208[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-26 10:59:54 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m526[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-26 12:12:52 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m341[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-26 12:17:34 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m350[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-26 15:12:12 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m398[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-26 15:26:01 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m358[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.18.5:[1m5173[22m/[39m
+
+===== START 2026-04-30 16:25:48 =====
+[2m4:25:49 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m1510[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.28.49.62:[1m5173[22m/[39m
+
+===== START 2026-05-06 18:46:51 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m468[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.2:[1m5173[22m/[39m
+
+===== START 2026-05-06 19:01:09 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m897[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.2:[1m5173[22m/[39m
+===== STOP 2026-05-06 19:01:18 =====
+===== STOP 2026-05-06 19:01:46 =====
+
+===== START 2026-05-06 19:03:06 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m776[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.2:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m7:13:16 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m7:13:22 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalHeader.tsx[22m
+[2m7:13:27 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalHeader.tsx[22m
+[2m7:16:06 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalHeader.tsx[22m
+[2m7:16:11 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m7:16:15 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m7:16:19 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m7:16:26 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+===== STOP 2026-05-06 19:35:32 =====
+
+===== START 2026-05-06 19:46:49 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m371[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.2:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m7:54:43 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /src/components/terminal/QueuePanel.tsx[22m
+[2m7:54:53 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx[22m
+[2m8:15:01 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SearchPrompt.tsx[22m
+[2m8:18:36 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalOverlay.tsx[22m
+[2m8:18:46 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/TerminalOverlay.tsx[22m
+[2m8:19:00 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SearchPrompt.tsx[22m
+===== STOP 2026-05-06 21:46:13 =====
+
+===== START 2026-05-13 11:27:46 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m259[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.151.145.135:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m12:00:28 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/components/terminal/SelectedTrackPanel.tsx[22m
+[2m12:00:28 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css[22m
+[2m12:00:28 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/terminal/SelectedTrackPanel.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m12:00:28 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/terminal/SelectedTrackPanel.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m12:00:38 p. m.[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/components/terminal/SelectedTrackPanel.tsx (resolved id: C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/src/components/terminal/SelectedTrackPanel.tsx) in C:/Users/jhanc/OneDrive/Desktop/my-modern-app/frontend/src/components/terminal/index.ts. Does the file exist?
+[2m12:00:39 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+===== STOP 2026-05-13 12:23:41 =====
+
+===== START 2026-05-13 13:17:42 =====
+[2m1:17:42 p. m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m1829[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.142.240.62:[1m5173[22m/[39m
+===== STOP 2026-05-13 14:01:01 =====
+
+===== START 2026-05-18 12:08:35 =====
+
+> frontend@0.0.0 dev
+> vite --host 0.0.0.0 --port 5173 --strictPort
+
+[31mfailed to load config from C:\Users\Paul\Documents\appBar\frontend\vite.config.ts[39m
+[31merror when starting dev server:
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@vitejs/plugin-react' imported from C:\Users\Paul\Documents\appBar\node_modules\.vite-temp\vite.config.ts.timestamp-1779124116581-4b902b7dfd706.mjs
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:764:81)
+    at moduleResolve (node:internal/modules/esm/resolve:855:18)
+    at defaultResolve (node:internal/modules/esm/resolve:988:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:697:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:714:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:746:52)
+    at #resolve (node:internal/modules/esm/loader:679:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:599:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:162:33)[39m
+===== STOP 2026-05-18 12:09:07 =====
+
+===== START 2026-05-18 12:11:11 =====
+
+> frontend@0.0.0 dev
+> vite --host 0.0.0.0 --port 5173 --strictPort
+
+[31mfailed to load config from C:\Users\Paul\Documents\appBar\frontend\vite.config.ts[39m
+[31merror when starting dev server:
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@vitejs/plugin-react' imported from C:\Users\Paul\Documents\appBar\node_modules\.vite-temp\vite.config.ts.timestamp-1779124272554-d602e5e7e7f5b.mjs
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:301:9)
+    at packageResolve (node:internal/modules/esm/resolve:764:81)
+    at moduleResolve (node:internal/modules/esm/resolve:855:18)
+    at defaultResolve (node:internal/modules/esm/resolve:988:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:697:20)
+    at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:714:38)
+    at ModuleLoader.resolveSync (node:internal/modules/esm/loader:746:52)
+    at #resolve (node:internal/modules/esm/loader:679:17)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:599:35)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:162:33)[39m
+===== STOP 2026-05-18 12:11:43 =====
+
+===== START 2026-05-18 12:14:41 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m446[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.0.2.15:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+===== STOP 2026-05-18 12:15:13 =====
+
+===== START 2026-05-18 12:36:20 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m308[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.0.2.15:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+===== STOP 2026-05-18 12:36:52 =====
+
+===== START 2026-05-18 15:09:47 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m541[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.0.2.15:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+===== STOP 2026-05-18 15:10:19 =====
+
+===== START 2026-05-18 15:10:24 =====
+[2m3:10:24 p.m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m543[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.0.2.15:[1m5173[22m/[39m
+===== STOP 2026-05-18 15:10:56 =====
+
+===== START 2026-05-18 15:15:29 =====
+[2m3:15:29 p.m.[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m514[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.0.2.15:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+
+===== START 2026-05-18 15:15:53 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m267[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.0.2.15:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+===== STOP 2026-05-18 15:16:12 =====
+===== STOP 2026-05-18 15:16:21 =====
+
+===== START 2026-05-18 16:02:14 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m350[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.0.2.15:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+===== STOP 2026-05-18 16:37:11 =====
+
+===== START 2026-05-18 17:38:56 =====
+
+  [32m[1mVITE[22m v8.0.3[39m  [2mready in [0m[1m399[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.0.2.15:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+===== STOP 2026-05-18 22:56:01 =====

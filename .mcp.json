@@ -1,0 +1,21 @@
+{
+    "mcpServers": {
+        "vbox": {
+            "command": "node",
+            "args": ["/home/paul/.claude/mcp/vbox-mcp/index.js"]
+        },
+        "filesystem": {
+            "command": "cmd",
+            "args": [
+                "/c",
+                "npx",
+                "-y",
+                "@modelcontextprotocol/server-filesystem",
+                "C:/Users/jhanc/OneDrive/Desktop/my-modern-app",
+                "C:/Users/jhanc/.claude",
+                "C:/Users/jhanc/AppData/Local/Mixxx/controllers",
+                "C:/Users/jhanc/OneDrive/Desktop"
+            ]
+        }
+    }
+}

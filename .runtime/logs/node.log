@@ -1,0 +1,247 @@
+
+===== START 2026-04-11 12:20:04 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-11 12:28:12 =====
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-11 12:28:16 =====
+
+===== START 2026-04-11 12:28:30 =====
+◇ injecting env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-11 15:52:12 =====
+◇ injecting env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-11 15:53:53 =====
+◇ injecting env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-11 16:25:54 =====
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-11 22:19:35 =====
+◇ injecting env (0) from .env // tip: ⌘ override existing { override: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-12 09:17:17 =====
+◇ injecting env (0) from .env // tip: ⌘ override existing { override: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-12 10:35:21 =====
+
+===== START 2026-04-12 11:17:01 =====
+◇ injecting env (0) from .env // tip: ⌘ override existing { override: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-12 11:30:37 =====
+
+===== START 2026-04-12 11:30:50 =====
+◇ injecting env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-12 11:47:03 =====
+
+===== START 2026-04-12 11:47:11 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-12 11:59:06 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-12 12:08:53 =====
+◇ injecting env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-12 12:18:34 =====
+
+===== START 2026-04-12 12:18:39 =====
+◇ injecting env (0) from .env // tip: ⌘ enable debugging { debug: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-12 13:10:06 =====
+◇ injecting env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-12 13:20:21 =====
+◇ injecting env (0) from .env // tip: ⌘ override existing { override: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-12 13:24:53 =====
+◇ injecting env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-12 20:38:19 =====
+◇ injecting env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-15 14:29:53 =====
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-15 15:50:48 =====
+◇ injecting env (0) from .env // tip: ⌘ enable debugging { debug: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-15 16:16:41 =====
+◇ injecting env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-15 17:59:29 =====
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-15 19:56:19 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-15 22:05:31 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-16 07:37:22 =====
+◇ injecting env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-16 07:38:15 =====
+
+===== START 2026-04-16 07:38:22 =====
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-16 09:55:16 =====
+
+===== START 2026-04-16 11:18:02 =====
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-16 11:35:20 =====
+
+===== START 2026-04-18 12:11:22 =====
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-18 12:12:57 =====
+
+===== START 2026-04-18 12:14:00 =====
+◇ injecting env (0) from .env // tip: ⌘ override existing { override: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-18 12:14:53 =====
+
+===== START 2026-04-18 12:14:58 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-04-18 12:15:50 =====
+
+===== START 2026-04-18 12:15:59 =====
+◇ injecting env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-26 10:59:53 =====
+◇ injecting env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-26 12:12:52 =====
+◇ injecting env (0) from .env // tip: ⌘ enable debugging { debug: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-26 12:17:33 =====
+◇ injecting env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-26 15:12:11 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-26 15:26:00 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-04-30 16:25:48 =====
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-05-06 18:46:50 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-05-06 19:01:08 =====
+◇ injecting env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-06 19:01:18 =====
+===== STOP 2026-05-06 19:01:46 =====
+
+===== START 2026-05-06 19:03:05 =====
+◇ injecting env (0) from .env // tip: ⌘ enable debugging { debug: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-06 19:35:32 =====
+
+===== START 2026-05-06 19:46:48 =====
+◇ injecting env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-06 21:46:14 =====
+
+===== START 2026-05-13 11:27:46 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-13 12:23:41 =====
+
+===== START 2026-05-13 13:17:41 =====
+◇ injecting env (0) from .env // tip: ⌘ override existing { override: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-13 14:01:01 =====
+
+===== START 2026-05-18 12:08:34 =====
+
+> backend-node@1.0.0 dev
+> tsx index.ts
+
+"tsx" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+===== STOP 2026-05-18 12:09:07 =====
+
+===== START 2026-05-18 12:11:10 =====
+
+> backend-node@1.0.0 dev
+> tsx index.ts
+
+"tsx" no se reconoce como un comando interno o externo,
+programa o archivo por lotes ejecutable.
+===== STOP 2026-05-18 12:11:43 =====
+
+===== START 2026-05-18 12:14:41 =====
+◇ injecting env (0) from .env // tip: ⌘ override existing { override: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-18 12:15:13 =====
+
+===== START 2026-05-18 12:36:20 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-18 12:36:52 =====
+
+===== START 2026-05-18 15:09:46 =====
+◇ injecting env (0) from .env // tip: ⌘ enable debugging { debug: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-18 15:10:19 =====
+
+===== START 2026-05-18 15:10:23 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-18 15:10:56 =====
+
+===== START 2026-05-18 15:15:28 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+
+===== START 2026-05-18 15:15:52 =====
+◇ injecting env (0) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-18 15:16:12 =====
+===== STOP 2026-05-18 15:16:21 =====
+
+===== START 2026-05-18 16:02:13 =====
+◇ injecting env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-18 16:37:11 =====
+
+===== START 2026-05-18 17:38:55 =====
+◇ injecting env (0) from .env // tip: ⌘ enable debugging { debug: true }
+[server]: Node.js API Server is running at http://127.0.0.1:3000
+===== STOP 2026-05-18 22:56:01 =====

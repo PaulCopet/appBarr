@@ -1,0 +1,25 @@
+[2026-05-13 11:14:37] [INFO] Puertos MIDI OUT disponibles: ['Microsoft GS Wavetable Synth 0', 'MyModernApp 1']
+[2026-05-13 11:14:37] [INFO] Puerto MIDI abierto: MyModernApp 1
+[2026-05-13 11:14:37] [INFO] Mixxx Companion iniciado | backend=http://127.0.0.1:3000
+[2026-05-13 11:14:37] [INFO] BD Mixxx: C:\Users\jhanc\AppData\Local\Mixxx\mixxxdb.sqlite
+[2026-05-13 11:14:37] [INFO] Auto DJ actual: 1 canciones en cola
+[2026-05-13 11:14:37] [INFO] Canal MIDI SysEx: activo
+[2026-05-13 11:14:37] [INFO] Escuchando comandos en segundo plano...
+[2026-05-13 11:14:50] [INFO] Procesando: Led Zeppelin - Black Dog (1971).mp4 -> end
+[2026-05-13 11:14:50] [INFO] SQLite OK - Led Zeppelin - Black Dog (1971).mp4 en BD (cola total: 2)
+[2026-05-13 11:14:50] [INFO] CC#1 + SysEx enviados (179 bytes)
+[2026-05-13 11:15:01] [INFO] Procesando: Queen - Bohemian Rhapsody (1975).mp4 -> end
+[2026-05-13 11:15:01] [INFO] SQLite OK - Queen - Bohemian Rhapsody (1975).mp4 en BD (cola total: 3)
+[2026-05-13 11:15:01] [INFO] CC#1 + SysEx enviados (177 bytes)
+[2026-05-13 11:16:12] [INFO] Procesando: Metallica - Fade to Black (1984).mp4 -> end
+[2026-05-13 11:16:12] [INFO] SQLite OK - Metallica - Fade to Black (1984).mp4 en BD (cola total: 4)
+[2026-05-13 11:16:12] [INFO] CC#1 + SysEx enviados (177 bytes)
+[2026-05-13 11:18:49] [INFO] Procesando: Queen - Bohemian Rhapsody (1975).mp4 -> end
+[2026-05-13 11:18:49] [INFO] SQLite OK - Queen - Bohemian Rhapsody (1975).mp4 en BD (cola total: 5)
+[2026-05-13 11:18:49] [INFO] CC#1 + SysEx enviados (180 bytes)
+[2026-05-13 11:18:50] [INFO] Procesando: Led Zeppelin - Immigrant Song (1970).mp4 -> end
+[2026-05-13 11:18:50] [INFO] SQLite OK - Led Zeppelin - Immigrant Song (1970).mp4 en BD (cola total: 6)
+[2026-05-13 11:18:50] [INFO] CC#1 + SysEx enviados (184 bytes)
+[2026-05-13 11:18:51] [INFO] Procesando: Queen - We Will Rock You (1977).mp4 -> end
+[2026-05-13 11:18:51] [INFO] SQLite OK - Queen - We Will Rock You (1977).mp4 en BD (cola total: 7)
+[2026-05-13 11:18:51] [INFO] CC#1 + SysEx enviados (179 bytes)
