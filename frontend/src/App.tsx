@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import {
   BirthdayLanding,
   EchoMessage,
+  LockScreen,
   QueuePanel,
   ResultsCounter,
   SearchPrompt,
@@ -14,9 +15,13 @@ import {
 } from './components/terminal';
 import { useRockTerminal } from './hooks/useRockTerminal';
 
+const LOCK_THRESHOLD = 5;
+
 function App() {
-  const [showLanding, setShowLanding] = useState(false);
+  const [showLanding, setShowLanding] = useState(true);
+  const [showLock, setShowLock] = useState(false);
   const [showQueue, setShowQueue] = useState(false);
+  const [lastLockedCount, setLastLockedCount] = useState(0);
 
   const {
     query,
@@ -35,7 +40,20 @@ function App() {
     confirmSelection,
     isKeyboardVisible,
     setIsKeyboardVisible,
+    queuedCount,
   } = useRockTerminal();
+
+  useEffect(() => {
+    if (queuedCount > 0 && queuedCount % LOCK_THRESHOLD === 0 && queuedCount !== lastLockedCount && !showLock) {
+      setShowLock(true);
+      setLastLockedCount(queuedCount);
+    }
+  }, [queuedCount, lastLockedCount, showLock]);
+
+  const handleUnlock = () => {
+    setShowLock(false);
+    setShowLanding(true);
+  };
 
   useEffect(() => {
     const hasFinePointer = window.matchMedia('(any-pointer: fine)').matches;
@@ -96,6 +114,7 @@ function App() {
 
   return (
     <div className="relative h-[100dvh] overflow-hidden bg-[radial-gradient(circle_at_10%_20%,#0a1907_0%,#030d02_45%,#020702_100%)] text-[#39ff14]">
+      {showLock && <LockScreen onUnlock={handleUnlock} />}
       {showLanding && <BirthdayLanding onClose={() => setShowLanding(false)} />}
       <TerminalOverlay />
 

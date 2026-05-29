@@ -1,0 +1,29 @@
+1:55:08 p. m. [vite] (client) Re-optimizing dependencies because vite config has changed
+
+  VITE v8.0.3  ready in 196 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.114.37.62:5173/
+
+===== START 2026-05-28 14:39:05 =====
+
+  VITE v8.0.3  ready in 154 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.114.37.62:5173/
+  ➜  Network: http://10.60.152.58:5173/
+  ➜  press h + enter to show help
+===== STOP 2026-05-28 14:39:35 =====
+
+===== START 2026-05-28 14:51:07 =====
+
+  VITE v8.0.3  ready in 170 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.114.37.62:5173/
+  ➜  Network: http://10.60.152.58:5173/
+  ➜  press h + enter to show help
+2:54:05 p. m. [vite] (client) hmr update /src/App.tsx, /src/index.css
+2:56:56 p. m. [vite] (client) hmr update /src/App.tsx, /src/index.css
+2:57:01 p. m. [vite] (client) hmr update /src/App.tsx, /src/index.css
+===== STOP 2026-05-28 21:26:06 =====

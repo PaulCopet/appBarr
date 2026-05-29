@@ -21,6 +21,7 @@ export const useRockTerminal = () => {
     const [echoKey, setEchoKey] = useState(0);
     const [isPageVisible, setIsPageVisible] = useState(() => document.visibilityState === 'visible');
     const [isKeyboardVisible, setIsKeyboardVisible] = useState(false);
+    const [queuedCount, setQueuedCount] = useState(0);
 
     useEffect(() => {
         const onVisibilityChange = () => {
@@ -149,6 +150,7 @@ export const useRockTerminal = () => {
 
             await enqueueDigitalDJTrack(selectedSong.path);
             showEcho(`>> ENVIADA A AUTOMIX: ${selectedSong.title}`);
+            setQueuedCount(c => c + 1);
         } catch (err) {
             console.error(err);
             const detail = err instanceof Error ? err.message : 'No se pudo encolar en DigitalDJ';
@@ -175,5 +177,6 @@ export const useRockTerminal = () => {
         confirmSelection,
         isKeyboardVisible,
         setIsKeyboardVisible,
+        queuedCount,
     };
 };

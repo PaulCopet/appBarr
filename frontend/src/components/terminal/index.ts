@@ -1,4 +1,5 @@
 export { default as BirthdayLanding } from './BirthdayLanding';
+export { default as LockScreen } from './LockScreen';
 export { default as QueuePanel } from './QueuePanel';
 export { default as EchoMessage } from './EchoMessage';
 export { default as ResultsCounter } from './ResultsCounter';

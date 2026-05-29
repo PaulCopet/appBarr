@@ -1,0 +1,1370 @@
+[
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "threading",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "threading",
+        "description": "threading",
+        "detail": "threading",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Sequence",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "sqlite3",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sqlite3",
+        "description": "sqlite3",
+        "detail": "sqlite3",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "urllib.error",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "urllib.error",
+        "description": "urllib.error",
+        "detail": "urllib.error",
+        "documentation": {}
+    },
+    {
+        "label": "urllib.request",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "urllib.request",
+        "description": "urllib.request",
+        "detail": "urllib.request",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "DigitalDJPluginQueue",
+        "importPath": "digitaldj_plugin",
+        "description": "digitaldj_plugin",
+        "isExtraImport": true,
+        "detail": "digitaldj_plugin",
+        "documentation": {}
+    },
+    {
+        "label": "ensure_mixxx_db",
+        "importPath": "mixxx_db_init",
+        "description": "mixxx_db_init",
+        "isExtraImport": true,
+        "detail": "mixxx_db_init",
+        "documentation": {}
+    },
+    {
+        "label": "ensure_mixxx_db",
+        "importPath": "mixxx_db_init",
+        "description": "mixxx_db_init",
+        "isExtraImport": true,
+        "detail": "mixxx_db_init",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_EXTENSIONS",
+        "importPath": "music_index",
+        "description": "music_index",
+        "isExtraImport": true,
+        "detail": "music_index",
+        "documentation": {}
+    },
+    {
+        "label": "MusicIndexService",
+        "importPath": "music_index",
+        "description": "music_index",
+        "isExtraImport": true,
+        "detail": "music_index",
+        "documentation": {}
+    },
+    {
+        "label": "argparse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "argparse",
+        "description": "argparse",
+        "detail": "argparse",
+        "documentation": {}
+    },
+    {
+        "label": "ctypes",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "ctypes",
+        "description": "ctypes",
+        "detail": "ctypes",
+        "documentation": {}
+    },
+    {
+        "label": "ctypes.wintypes",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "ctypes.wintypes",
+        "description": "ctypes.wintypes",
+        "detail": "ctypes.wintypes",
+        "documentation": {}
+    },
+    {
+        "label": "io",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "io",
+        "description": "io",
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "importlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "importlib",
+        "description": "importlib",
+        "detail": "importlib",
+        "documentation": {}
+    },
+    {
+        "label": "contextmanager",
+        "importPath": "contextlib",
+        "description": "contextlib",
+        "isExtraImport": true,
+        "detail": "contextlib",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "ipaddress",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "ipaddress",
+        "description": "ipaddress",
+        "detail": "ipaddress",
+        "documentation": {}
+    },
+    {
+        "label": "socket",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "socket",
+        "description": "socket",
+        "detail": "socket",
+        "documentation": {}
+    },
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "urllib.parse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "urllib.parse",
+        "description": "urllib.parse",
+        "detail": "urllib.parse",
+        "documentation": {}
+    },
+    {
+        "label": "webbrowser",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "webbrowser",
+        "description": "webbrowser",
+        "detail": "webbrowser",
+        "documentation": {}
+    },
+    {
+        "label": "DigitalDJPluginQueue",
+        "kind": 6,
+        "importPath": "backend-python.digitaldj_plugin",
+        "description": "backend-python.digitaldj_plugin",
+        "peekOfCode": "class DigitalDJPluginQueue:\n    \"\"\"File-backed queue used by a DigitalDJ companion plugin.\"\"\"\n    def __init__(self, storage_dir: Path):\n        self._storage_dir = storage_dir\n        self._queue_file = storage_dir / \"commands.json\"\n        self._playlist_file = storage_dir / \"digitaldj_queue.m3u8\"\n        self._lock = threading.Lock()\n        self._storage_dir.mkdir(parents=True, exist_ok=True)\n        if not self._queue_file.exists():\n            self._queue_file.write_text(\"[]\\n\", encoding=\"utf-8\")",
+        "detail": "backend-python.digitaldj_plugin",
+        "documentation": {}
+    },
+    {
+        "label": "utc_now_iso",
+        "kind": 2,
+        "importPath": "backend-python.digitaldj_plugin",
+        "description": "backend-python.digitaldj_plugin",
+        "peekOfCode": "def utc_now_iso() -> str:\n    return datetime.now(timezone.utc).isoformat()\ndef parse_iso_datetime(value: str) -> datetime | None:\n    try:\n        parsed = datetime.fromisoformat(value)\n    except ValueError:\n        return None\n    if parsed.tzinfo is None:\n        return parsed.replace(tzinfo=timezone.utc)\n    return parsed",
+        "detail": "backend-python.digitaldj_plugin",
+        "documentation": {}
+    },
+    {
+        "label": "parse_iso_datetime",
+        "kind": 2,
+        "importPath": "backend-python.digitaldj_plugin",
+        "description": "backend-python.digitaldj_plugin",
+        "peekOfCode": "def parse_iso_datetime(value: str) -> datetime | None:\n    try:\n        parsed = datetime.fromisoformat(value)\n    except ValueError:\n        return None\n    if parsed.tzinfo is None:\n        return parsed.replace(tzinfo=timezone.utc)\n    return parsed\nclass DigitalDJPluginQueue:\n    \"\"\"File-backed queue used by a DigitalDJ companion plugin.\"\"\"",
+        "detail": "backend-python.digitaldj_plugin",
+        "documentation": {}
+    },
+    {
+        "label": "ACTIVE_STATUSES",
+        "kind": 5,
+        "importPath": "backend-python.digitaldj_plugin",
+        "description": "backend-python.digitaldj_plugin",
+        "peekOfCode": "ACTIVE_STATUSES = {\"pending\", \"in_progress\"}\nFINAL_STATUSES = {\"done\", \"failed\"}\nIN_PROGRESS_REQUEUE_SECONDS = 120\ndef utc_now_iso() -> str:\n    return datetime.now(timezone.utc).isoformat()\ndef parse_iso_datetime(value: str) -> datetime | None:\n    try:\n        parsed = datetime.fromisoformat(value)\n    except ValueError:\n        return None",
+        "detail": "backend-python.digitaldj_plugin",
+        "documentation": {}
+    },
+    {
+        "label": "FINAL_STATUSES",
+        "kind": 5,
+        "importPath": "backend-python.digitaldj_plugin",
+        "description": "backend-python.digitaldj_plugin",
+        "peekOfCode": "FINAL_STATUSES = {\"done\", \"failed\"}\nIN_PROGRESS_REQUEUE_SECONDS = 120\ndef utc_now_iso() -> str:\n    return datetime.now(timezone.utc).isoformat()\ndef parse_iso_datetime(value: str) -> datetime | None:\n    try:\n        parsed = datetime.fromisoformat(value)\n    except ValueError:\n        return None\n    if parsed.tzinfo is None:",
+        "detail": "backend-python.digitaldj_plugin",
+        "documentation": {}
+    },
+    {
+        "label": "IN_PROGRESS_REQUEUE_SECONDS",
+        "kind": 5,
+        "importPath": "backend-python.digitaldj_plugin",
+        "description": "backend-python.digitaldj_plugin",
+        "peekOfCode": "IN_PROGRESS_REQUEUE_SECONDS = 120\ndef utc_now_iso() -> str:\n    return datetime.now(timezone.utc).isoformat()\ndef parse_iso_datetime(value: str) -> datetime | None:\n    try:\n        parsed = datetime.fromisoformat(value)\n    except ValueError:\n        return None\n    if parsed.tzinfo is None:\n        return parsed.replace(tzinfo=timezone.utc)",
+        "detail": "backend-python.digitaldj_plugin",
+        "documentation": {}
+    },
+    {
+        "label": "MusicScanRequest",
+        "kind": 6,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "class MusicScanRequest(BaseModel):\n    path: str = Field(default=\"\", description=\"Carpeta raiz a escanear (una sola)\")\n    full_rescan: bool = Field(default=False, description=\"Si true, fuerza recargar metadata\")\n    recursive: bool = Field(\n        default=True,\n        description=\"Compatibilidad con clientes antiguos: el servicio siempre escanea raiz + subcarpetas\",\n    )\n    extensions: list[str] | None = Field(\n        default=None,\n        description=\"Extensiones de audio permitidas; por defecto usa formato comun\",",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "MusicQueueRequest",
+        "kind": 6,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "class MusicQueueRequest(BaseModel):\n    path: str = Field(..., description=\"Ruta absoluta de la cancion\")\n    target: str = Field(default=\"automix-first\", description=\"Destino logico para el plugin\")\nclass DigitalDJCommandAckRequest(BaseModel):\n    success: bool = Field(..., description=\"Resultado del plugin al ejecutar el comando\")\n    detail: str | None = Field(default=None, description=\"Detalle opcional del procesamiento\")\nclass MusicConfigRequest(BaseModel):\n    paths: list[str] | None = Field(default=None, description=\"Lista de rutas de biblioteca\")\n    path: str | None = Field(default=None, description=\"Ruta de biblioteca (legacy, usa paths)\")\n    auto_scan_on_start: bool | None = Field(",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "DigitalDJCommandAckRequest",
+        "kind": 6,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "class DigitalDJCommandAckRequest(BaseModel):\n    success: bool = Field(..., description=\"Resultado del plugin al ejecutar el comando\")\n    detail: str | None = Field(default=None, description=\"Detalle opcional del procesamiento\")\nclass MusicConfigRequest(BaseModel):\n    paths: list[str] | None = Field(default=None, description=\"Lista de rutas de biblioteca\")\n    path: str | None = Field(default=None, description=\"Ruta de biblioteca (legacy, usa paths)\")\n    auto_scan_on_start: bool | None = Field(\n        default=None,\n        description=\"Si true, inicia escaneo automaticamente al levantar Python\",\n    )",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "MusicConfigRequest",
+        "kind": 6,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "class MusicConfigRequest(BaseModel):\n    paths: list[str] | None = Field(default=None, description=\"Lista de rutas de biblioteca\")\n    path: str | None = Field(default=None, description=\"Ruta de biblioteca (legacy, usa paths)\")\n    auto_scan_on_start: bool | None = Field(\n        default=None,\n        description=\"Si true, inicia escaneo automaticamente al levantar Python\",\n    )\n    mixxx_db_path: str | None = Field(default=None, description=\"Ruta a mixxxdb.sqlite\")\ndef _current_library_paths() -> list[str]:\n    paths = music_config.get(\"library_paths\", [])",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "on_startup",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def on_startup() -> None:\n    should_auto_scan = bool(music_config.get(\"auto_scan_on_start\", True))\n    if not should_auto_scan:\n        return\n    paths = _current_library_paths()\n    if not paths:\n        return\n    threading.Thread(\n        target=_scan_all_paths_sequential,\n        kwargs={\"paths\": paths, \"full_rescan\": False},",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "read_root",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def read_root():\n    return {\n        \"message\": \"Python Music Service online\",\n        \"admin\": \"Desktop UI disponible con start_all.py\",\n    }\n@app.get(\"/api/ai/status\")\ndef read_status():\n    return {\n        \"service\": \"FastAPI ML Service\",\n        \"status\": \"online\",",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "read_status",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def read_status():\n    return {\n        \"service\": \"FastAPI ML Service\",\n        \"status\": \"online\",\n        \"models_loaded\": 3,\n        \"uptime_seconds\": int(time.time() - _app_started_at),\n    }\n@app.get(\"/api/system/status\")\ndef get_system_status():\n    latest_scan = music_index.get_scan_run(_last_scan_id) if _last_scan_id else music_index.get_latest_scan_run()",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_system_status",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def get_system_status():\n    latest_scan = music_index.get_scan_run(_last_scan_id) if _last_scan_id else music_index.get_latest_scan_run()\n    node = _probe_url(NODE_STATUS_URL)\n    frontend = _probe_url(FRONTEND_STATUS_URL)\n    return {\n        \"python\": {\n            \"online\": True,\n            \"uptime_seconds\": int(time.time() - _app_started_at),\n            \"active_scans\": len(_active_scans),\n        },",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_music_config",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def get_music_config():\n    paths = _current_library_paths()\n    return {\n        \"library_paths\": paths,\n        \"library_path\": paths[0] if paths else \"\",\n        \"auto_scan_on_start\": bool(music_config.get(\"auto_scan_on_start\", True)),\n        \"mixxx_db_path\": music_config.get(\"mixxx_db_path\", MIXXX_DB_DEFAULT),\n    }\n@app.put(\"/api/music/config\")\ndef update_music_config(request: MusicConfigRequest):",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "update_music_config",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def update_music_config(request: MusicConfigRequest):\n    if request.paths is not None:\n        validated: list[str] = []\n        for raw_path in request.paths:\n            normalized = raw_path.strip()\n            if not normalized:\n                continue\n            root = Path(normalized).expanduser().resolve()\n            if not root.exists() or not root.is_dir():\n                raise HTTPException(",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "start_music_scan",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def start_music_scan(request: MusicScanRequest):\n    return _start_scan(\n        path=request.path,\n        full_rescan=request.full_rescan,\n        recursive=True,\n        extensions=request.extensions,\n    )\n@app.post(\"/api/music/scan/all\")\ndef start_all_scans(full_rescan: bool = False):\n    paths = _current_library_paths()",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "start_all_scans",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def start_all_scans(full_rescan: bool = False):\n    paths = _current_library_paths()\n    if not paths:\n        raise HTTPException(status_code=400, detail=\"No hay rutas de biblioteca configuradas\")\n    threading.Thread(\n        target=_scan_all_paths_sequential,\n        kwargs={\"paths\": paths, \"full_rescan\": full_rescan},\n        daemon=True,\n        name=\"scan-all\",\n    ).start()",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "enqueue_music_track",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def enqueue_music_track(request: MusicQueueRequest):\n    track_path = _resolve_track_path(request.path)\n    target = request.target.strip() or \"automix-first\"\n    command = digitaldj_queue.enqueue_track(file_path=track_path, target=target)\n    return {\n        \"status\": \"queued\",\n        \"target\": target,\n        \"command\": command,\n        \"message\": \"Cancion encolada para el plugin de DigitalDJ\",\n        \"playlist_file\": str(digitaldj_queue.playlist_file),",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_plugin_status",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def get_plugin_status():\n    return digitaldj_queue.stats()\n@app.get(\"/api/plugin/commands\")\ndef list_plugin_commands(\n    limit: int = Query(default=50, ge=1, le=500),\n    status: str | None = Query(default=None),\n):\n    return {\"commands\": digitaldj_queue.list_commands(limit=limit, status=status)}\n@app.get(\"/api/plugin/commands/next\")\ndef pull_plugin_command():",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "list_plugin_commands",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def list_plugin_commands(\n    limit: int = Query(default=50, ge=1, le=500),\n    status: str | None = Query(default=None),\n):\n    return {\"commands\": digitaldj_queue.list_commands(limit=limit, status=status)}\n@app.get(\"/api/plugin/commands/next\")\ndef pull_plugin_command():\n    command = digitaldj_queue.pull_next_command()\n    if command is None:\n        return {\"status\": \"empty\", \"command\": None}",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "pull_plugin_command",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def pull_plugin_command():\n    command = digitaldj_queue.pull_next_command()\n    if command is None:\n        return {\"status\": \"empty\", \"command\": None}\n    return {\"status\": \"ok\", \"command\": command}\n@app.post(\"/api/plugin/commands/{command_id}/ack\")\ndef acknowledge_plugin_command(command_id: str, request: DigitalDJCommandAckRequest):\n    command = digitaldj_queue.acknowledge_command(\n        command_id,\n        success=request.success,",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "acknowledge_plugin_command",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def acknowledge_plugin_command(command_id: str, request: DigitalDJCommandAckRequest):\n    command = digitaldj_queue.acknowledge_command(\n        command_id,\n        success=request.success,\n        detail=request.detail,\n    )\n    if command is None:\n        raise HTTPException(status_code=404, detail=\"No existe comando para ese id\")\n    return {\"status\": \"ok\", \"command\": command}\n@app.get(\"/api/music/scan/latest\")",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_latest_scan_status",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def get_latest_scan_status():\n    run = music_index.get_scan_run(_last_scan_id) if _last_scan_id else music_index.get_latest_scan_run()\n    if run is None:\n        return {\n            \"status\": \"not_started\",\n            \"detail\": \"Todavia no se ha ejecutado ningun escaneo\",\n        }\n    return run\n@app.get(\"/api/music/scan/{scan_id}\")\ndef get_scan_status(scan_id: str):",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_scan_status",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def get_scan_status(scan_id: str):\n    run = music_index.get_scan_run(scan_id)\n    if run is None:\n        raise HTTPException(status_code=404, detail=\"No existe un escaneo con ese scan_id\")\n    return run\n@app.get(\"/api/music/catalog\")\ndef get_music_catalog(\n    q: str = Query(default=\"\"),\n    offset: int = Query(default=0, ge=0),\n    limit: int = Query(default=100, ge=1, le=500),",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_music_catalog",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def get_music_catalog(\n    q: str = Query(default=\"\"),\n    offset: int = Query(default=0, ge=0),\n    limit: int = Query(default=100, ge=1, le=500),\n    sort: str = Query(default=\"title\"),\n    include_inactive: bool = Query(default=False),\n    root_path: str | None = Query(default=None),\n    dedupe: bool = Query(default=True),\n):\n    return music_index.list_catalog(",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_music_changes",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def get_music_changes(\n    since: str | None = Query(default=None),\n    limit: int = Query(default=200, ge=1, le=5000),\n):\n    return music_index.list_changes(since=since, limit=limit)\n@app.get(\"/api/music/stats/tree\")\ndef get_music_stats_tree(dedupe: bool = Query(default=True)):\n    return music_index.get_catalog_tree(dedupe=dedupe)\n@app.get(\"/api/mixxx/queue\")\ndef get_mixxx_queue():",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_music_stats_tree",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def get_music_stats_tree(dedupe: bool = Query(default=True)):\n    return music_index.get_catalog_tree(dedupe=dedupe)\n@app.get(\"/api/mixxx/queue\")\ndef get_mixxx_queue():\n    mixxx_db_path = Path(music_config.get(\"mixxx_db_path\", MIXXX_DB_DEFAULT))\n    if not mixxx_db_path.exists():\n        try:\n            ensure_mixxx_db(mixxx_db_path)\n        except Exception:\n            return {\"tracks\": [], \"total\": 0, \"db_found\": False}",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_mixxx_queue",
+        "kind": 2,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "def get_mixxx_queue():\n    mixxx_db_path = Path(music_config.get(\"mixxx_db_path\", MIXXX_DB_DEFAULT))\n    if not mixxx_db_path.exists():\n        try:\n            ensure_mixxx_db(mixxx_db_path)\n        except Exception:\n            return {\"tracks\": [], \"total\": 0, \"db_found\": False}\n    try:\n        conn = sqlite3.connect(str(mixxx_db_path), timeout=3.0)\n        try:",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "app = FastAPI(title=\"Python Microservice API\")\nMIXXX_DB_DEFAULT = str(Path.home() / \"AppData\" / \"Local\" / \"Mixxx\" / \"mixxxdb.sqlite\")\nAUTODJ_PLAYLIST_ID = 1\nSERVICE_ROOT = Path(__file__).resolve().parent\nDATA_DIR = SERVICE_ROOT / \"data\"\nDEFAULT_MUSIC_PATH = os.getenv(\"MUSIC_LIBRARY_PATH\", \"\").strip()\nMUSIC_INDEX_DB = Path(os.getenv(\"MUSIC_INDEX_DB\", str(DATA_DIR / \"music-index.db\")))\nMUSIC_CONFIG_PATH = Path(os.getenv(\"MUSIC_CONFIG_PATH\", str(DATA_DIR / \"music-config.json\")))\nDIGITALDJ_PLUGIN_DIR = Path(os.getenv(\"DIGITALDJ_PLUGIN_DIR\", str(DATA_DIR / \"digitaldj-plugin\")))\nFRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "MIXXX_DB_DEFAULT",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "MIXXX_DB_DEFAULT = str(Path.home() / \"AppData\" / \"Local\" / \"Mixxx\" / \"mixxxdb.sqlite\")\nAUTODJ_PLAYLIST_ID = 1\nSERVICE_ROOT = Path(__file__).resolve().parent\nDATA_DIR = SERVICE_ROOT / \"data\"\nDEFAULT_MUSIC_PATH = os.getenv(\"MUSIC_LIBRARY_PATH\", \"\").strip()\nMUSIC_INDEX_DB = Path(os.getenv(\"MUSIC_INDEX_DB\", str(DATA_DIR / \"music-index.db\")))\nMUSIC_CONFIG_PATH = Path(os.getenv(\"MUSIC_CONFIG_PATH\", str(DATA_DIR / \"music-config.json\")))\nDIGITALDJ_PLUGIN_DIR = Path(os.getenv(\"DIGITALDJ_PLUGIN_DIR\", str(DATA_DIR / \"digitaldj-plugin\")))\nFRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")\nNODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "AUTODJ_PLAYLIST_ID",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "AUTODJ_PLAYLIST_ID = 1\nSERVICE_ROOT = Path(__file__).resolve().parent\nDATA_DIR = SERVICE_ROOT / \"data\"\nDEFAULT_MUSIC_PATH = os.getenv(\"MUSIC_LIBRARY_PATH\", \"\").strip()\nMUSIC_INDEX_DB = Path(os.getenv(\"MUSIC_INDEX_DB\", str(DATA_DIR / \"music-index.db\")))\nMUSIC_CONFIG_PATH = Path(os.getenv(\"MUSIC_CONFIG_PATH\", str(DATA_DIR / \"music-config.json\")))\nDIGITALDJ_PLUGIN_DIR = Path(os.getenv(\"DIGITALDJ_PLUGIN_DIR\", str(DATA_DIR / \"digitaldj-plugin\")))\nFRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")\nNODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")\nAUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "SERVICE_ROOT",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "SERVICE_ROOT = Path(__file__).resolve().parent\nDATA_DIR = SERVICE_ROOT / \"data\"\nDEFAULT_MUSIC_PATH = os.getenv(\"MUSIC_LIBRARY_PATH\", \"\").strip()\nMUSIC_INDEX_DB = Path(os.getenv(\"MUSIC_INDEX_DB\", str(DATA_DIR / \"music-index.db\")))\nMUSIC_CONFIG_PATH = Path(os.getenv(\"MUSIC_CONFIG_PATH\", str(DATA_DIR / \"music-config.json\")))\nDIGITALDJ_PLUGIN_DIR = Path(os.getenv(\"DIGITALDJ_PLUGIN_DIR\", str(DATA_DIR / \"digitaldj-plugin\")))\nFRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")\nNODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")\nAUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {\n    \"1\",",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "DATA_DIR",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "DATA_DIR = SERVICE_ROOT / \"data\"\nDEFAULT_MUSIC_PATH = os.getenv(\"MUSIC_LIBRARY_PATH\", \"\").strip()\nMUSIC_INDEX_DB = Path(os.getenv(\"MUSIC_INDEX_DB\", str(DATA_DIR / \"music-index.db\")))\nMUSIC_CONFIG_PATH = Path(os.getenv(\"MUSIC_CONFIG_PATH\", str(DATA_DIR / \"music-config.json\")))\nDIGITALDJ_PLUGIN_DIR = Path(os.getenv(\"DIGITALDJ_PLUGIN_DIR\", str(DATA_DIR / \"digitaldj-plugin\")))\nFRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")\nNODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")\nAUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {\n    \"1\",\n    \"true\",",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_MUSIC_PATH",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "DEFAULT_MUSIC_PATH = os.getenv(\"MUSIC_LIBRARY_PATH\", \"\").strip()\nMUSIC_INDEX_DB = Path(os.getenv(\"MUSIC_INDEX_DB\", str(DATA_DIR / \"music-index.db\")))\nMUSIC_CONFIG_PATH = Path(os.getenv(\"MUSIC_CONFIG_PATH\", str(DATA_DIR / \"music-config.json\")))\nDIGITALDJ_PLUGIN_DIR = Path(os.getenv(\"DIGITALDJ_PLUGIN_DIR\", str(DATA_DIR / \"digitaldj-plugin\")))\nFRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")\nNODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")\nAUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {\n    \"1\",\n    \"true\",\n    \"yes\",",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "MUSIC_INDEX_DB",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "MUSIC_INDEX_DB = Path(os.getenv(\"MUSIC_INDEX_DB\", str(DATA_DIR / \"music-index.db\")))\nMUSIC_CONFIG_PATH = Path(os.getenv(\"MUSIC_CONFIG_PATH\", str(DATA_DIR / \"music-config.json\")))\nDIGITALDJ_PLUGIN_DIR = Path(os.getenv(\"DIGITALDJ_PLUGIN_DIR\", str(DATA_DIR / \"digitaldj-plugin\")))\nFRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")\nNODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")\nAUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {\n    \"1\",\n    \"true\",\n    \"yes\",\n    \"on\",",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "MUSIC_CONFIG_PATH",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "MUSIC_CONFIG_PATH = Path(os.getenv(\"MUSIC_CONFIG_PATH\", str(DATA_DIR / \"music-config.json\")))\nDIGITALDJ_PLUGIN_DIR = Path(os.getenv(\"DIGITALDJ_PLUGIN_DIR\", str(DATA_DIR / \"digitaldj-plugin\")))\nFRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")\nNODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")\nAUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {\n    \"1\",\n    \"true\",\n    \"yes\",\n    \"on\",\n}",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "DIGITALDJ_PLUGIN_DIR",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "DIGITALDJ_PLUGIN_DIR = Path(os.getenv(\"DIGITALDJ_PLUGIN_DIR\", str(DATA_DIR / \"digitaldj-plugin\")))\nFRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")\nNODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")\nAUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {\n    \"1\",\n    \"true\",\n    \"yes\",\n    \"on\",\n}\nALLOWED_ORIGINS = [",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "FRONTEND_STATUS_URL",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "FRONTEND_STATUS_URL = os.getenv(\"FRONTEND_STATUS_URL\", \"http://127.0.0.1:5173\")\nNODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")\nAUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {\n    \"1\",\n    \"true\",\n    \"yes\",\n    \"on\",\n}\nALLOWED_ORIGINS = [\n    origin.strip()",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "NODE_STATUS_URL",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "NODE_STATUS_URL = os.getenv(\"NODE_STATUS_URL\", \"http://127.0.0.1:3000/api/status\")\nAUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {\n    \"1\",\n    \"true\",\n    \"yes\",\n    \"on\",\n}\nALLOWED_ORIGINS = [\n    origin.strip()\n    for origin in os.getenv(\"ALLOWED_ORIGINS\", \"http://localhost:5173,http://localhost:3000\").split(\",\")",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "AUTO_SCAN_ENV_DEFAULT",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "AUTO_SCAN_ENV_DEFAULT = os.getenv(\"MUSIC_AUTO_SCAN_ON_START\", \"true\").strip().lower() in {\n    \"1\",\n    \"true\",\n    \"yes\",\n    \"on\",\n}\nALLOWED_ORIGINS = [\n    origin.strip()\n    for origin in os.getenv(\"ALLOWED_ORIGINS\", \"http://localhost:5173,http://localhost:3000\").split(\",\")\n    if origin.strip()",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_ORIGINS",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "ALLOWED_ORIGINS = [\n    origin.strip()\n    for origin in os.getenv(\"ALLOWED_ORIGINS\", \"http://localhost:5173,http://localhost:3000\").split(\",\")\n    if origin.strip()\n]\nmusic_index = MusicIndexService(MUSIC_INDEX_DB)\ndigitaldj_queue = DigitalDJPluginQueue(DIGITALDJ_PLUGIN_DIR)\n_active_scans: set[str] = set()\n_scan_lock = threading.Lock()\n_last_scan_id: str | None = None",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "music_index",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "music_index = MusicIndexService(MUSIC_INDEX_DB)\ndigitaldj_queue = DigitalDJPluginQueue(DIGITALDJ_PLUGIN_DIR)\n_active_scans: set[str] = set()\n_scan_lock = threading.Lock()\n_last_scan_id: str | None = None\n_app_started_at = time.time()\ndef _default_config() -> dict[str, Any]:\n    paths = [DEFAULT_MUSIC_PATH] if DEFAULT_MUSIC_PATH else []\n    return {\n        \"library_paths\": paths,",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "digitaldj_queue",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "digitaldj_queue = DigitalDJPluginQueue(DIGITALDJ_PLUGIN_DIR)\n_active_scans: set[str] = set()\n_scan_lock = threading.Lock()\n_last_scan_id: str | None = None\n_app_started_at = time.time()\ndef _default_config() -> dict[str, Any]:\n    paths = [DEFAULT_MUSIC_PATH] if DEFAULT_MUSIC_PATH else []\n    return {\n        \"library_paths\": paths,\n        \"auto_scan_on_start\": AUTO_SCAN_ENV_DEFAULT,",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "_scan_lock",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "_scan_lock = threading.Lock()\n_last_scan_id: str | None = None\n_app_started_at = time.time()\ndef _default_config() -> dict[str, Any]:\n    paths = [DEFAULT_MUSIC_PATH] if DEFAULT_MUSIC_PATH else []\n    return {\n        \"library_paths\": paths,\n        \"auto_scan_on_start\": AUTO_SCAN_ENV_DEFAULT,\n        \"mixxx_db_path\": MIXXX_DB_DEFAULT,\n    }",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "_app_started_at",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "_app_started_at = time.time()\ndef _default_config() -> dict[str, Any]:\n    paths = [DEFAULT_MUSIC_PATH] if DEFAULT_MUSIC_PATH else []\n    return {\n        \"library_paths\": paths,\n        \"auto_scan_on_start\": AUTO_SCAN_ENV_DEFAULT,\n        \"mixxx_db_path\": MIXXX_DB_DEFAULT,\n    }\ndef _load_music_config() -> dict[str, Any]:\n    config = _default_config()",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "music_config",
+        "kind": 5,
+        "importPath": "backend-python.main",
+        "description": "backend-python.main",
+        "peekOfCode": "music_config = _load_music_config()\n# Configurar CORS para permitir que el frontend se comunique con este servicio\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=[\"*\"],\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],\n)\nclass MusicScanRequest(BaseModel):\n    path: str = Field(default=\"\", description=\"Carpeta raiz a escanear (una sola)\")",
+        "detail": "backend-python.main",
+        "documentation": {}
+    },
+    {
+        "label": "_KEYBDINPUT",
+        "kind": 6,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "class _KEYBDINPUT(ctypes.Structure):\n    _fields_ = [\n        (\"wVk\",         ctypes.c_ushort),\n        (\"wScan\",       ctypes.c_ushort),\n        (\"dwFlags\",     ctypes.c_ulong),\n        (\"time\",        ctypes.c_ulong),\n        (\"dwExtraInfo\", ctypes.c_ulong),\n    ]\nclass _INPUT_UNION(ctypes.Union):\n    _fields_ = [(\"ki\", _KEYBDINPUT)]",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "_INPUT_UNION",
+        "kind": 6,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "class _INPUT_UNION(ctypes.Union):\n    _fields_ = [(\"ki\", _KEYBDINPUT)]\nclass _INPUT(ctypes.Structure):\n    _fields_ = [(\"type\", ctypes.c_ulong), (\"_u\", _INPUT_UNION)]\ndef _find_mixxx_hwnd() -> int | None:\n    \"\"\"Busca el handle de la ventana principal de Mixxx.\"\"\"\n    result: list[int] = []\n    EnumProc = ctypes.WINFUNCTYPE(ctypes.c_bool, ctypes.wintypes.HWND, ctypes.wintypes.LPARAM)\n    def _cb(hwnd: int, _: int) -> bool:\n        length = ctypes.windll.user32.GetWindowTextLengthW(hwnd)",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "_INPUT",
+        "kind": 6,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "class _INPUT(ctypes.Structure):\n    _fields_ = [(\"type\", ctypes.c_ulong), (\"_u\", _INPUT_UNION)]\ndef _find_mixxx_hwnd() -> int | None:\n    \"\"\"Busca el handle de la ventana principal de Mixxx.\"\"\"\n    result: list[int] = []\n    EnumProc = ctypes.WINFUNCTYPE(ctypes.c_bool, ctypes.wintypes.HWND, ctypes.wintypes.LPARAM)\n    def _cb(hwnd: int, _: int) -> bool:\n        length = ctypes.windll.user32.GetWindowTextLengthW(hwnd)\n        if length > 0:\n            buf = ctypes.create_unicode_buffer(length + 1)",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "MidiSender",
+        "kind": 6,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "class MidiSender:\n    \"\"\"Envía mensajes MIDI SysEx al puerto virtual MyModernApp (loopMIDI).\"\"\"\n    MIDI_PORT_NAME = \"MyModernApp\"\n    def __init__(self) -> None:\n        self._port: Any = None\n        self._rtmidi: Any = None\n        self._connect()\n    def _connect(self) -> None:\n        try:\n            import rtmidi  # type: ignore[import]",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "MixxxDB",
+        "kind": 6,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "class MixxxDB:\n    def __init__(self, db_path: Path) -> None:\n        self.db_path = db_path\n    def _connect(self) -> sqlite3.Connection:\n        conn = sqlite3.connect(str(self.db_path), timeout=5.0)\n        conn.execute(\"PRAGMA journal_mode=WAL\")\n        return conn\n    def ensure_track(self, file_path: str) -> int:\n        path = Path(file_path)\n        # Mixxx stores paths with forward slashes on Windows; normalise before lookup",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "MixxxCompanion",
+        "kind": 6,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "class MixxxCompanion:\n    def __init__(\n        self,\n        backend_url: str,\n        db: MixxxDB,\n        midi: MidiSender,\n        poll_interval_ms: int,\n    ) -> None:\n        self.backend_url = backend_url.rstrip(\"/\")\n        self.db = db",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "trigger_autodj_skip",
+        "kind": 2,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "def trigger_autodj_skip() -> bool:\n    \"\"\"\n    Envía Shift+F10 a Mixxx (shortcut de skip_next en Auto DJ).\n    Trae Mixxx al frente brevemente, envía la tecla, devuelve el foco.\n    Retorna True si Mixxx fue encontrado y la tecla enviada.\n    \"\"\"\n    hwnd = _find_mixxx_hwnd()\n    if hwnd is None:\n        return False\n    user32 = ctypes.windll.user32",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "def main() -> int:\n    parser = argparse.ArgumentParser(description=\"Mixxx companion para my-modern-app\")\n    parser.add_argument(\"--backend-url\", default=DEFAULT_BACKEND_URL)\n    parser.add_argument(\"--db-path\", default=str(MIXXX_DB_DEFAULT))\n    parser.add_argument(\"--poll-interval\", type=int, default=DEFAULT_POLL_INTERVAL_MS)\n    parser.add_argument(\"--once\", action=\"store_true\")\n    args = parser.parse_args()\n    db   = MixxxDB(Path(args.db_path))\n    midi = MidiSender()\n    companion = MixxxCompanion(",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "MIXXX_DB_DEFAULT",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "MIXXX_DB_DEFAULT = Path.home() / \"AppData\" / \"Local\" / \"Mixxx\" / \"mixxxdb.sqlite\"\nAUTODJ_PLAYLIST_ID = 1\n# ── Configuración ──────────────────────────────────────────────────────────────\nDEFAULT_BACKEND_URL = \"http://127.0.0.1:3000\"\nDEFAULT_POLL_INTERVAL_MS = 1000\nSYSEX_MANUFACTURER_ID = 0x7D  # ID para uso educativo/desarrollo\n_FIRST_TARGETS = {\"automix-first\", \"automix_next\", \"automix-add-next\", \"playlist-first\"}\n# ── Control de ventana Mixxx (skip_next via Shift+F10) ────────────────────────\n_VK_SHIFT = 0x10\n_VK_F10   = 0x79",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "AUTODJ_PLAYLIST_ID",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "AUTODJ_PLAYLIST_ID = 1\n# ── Configuración ──────────────────────────────────────────────────────────────\nDEFAULT_BACKEND_URL = \"http://127.0.0.1:3000\"\nDEFAULT_POLL_INTERVAL_MS = 1000\nSYSEX_MANUFACTURER_ID = 0x7D  # ID para uso educativo/desarrollo\n_FIRST_TARGETS = {\"automix-first\", \"automix_next\", \"automix-add-next\", \"playlist-first\"}\n# ── Control de ventana Mixxx (skip_next via Shift+F10) ────────────────────────\n_VK_SHIFT = 0x10\n_VK_F10   = 0x79\n_KEYEVENTF_KEYUP = 0x0002",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_BACKEND_URL",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "DEFAULT_BACKEND_URL = \"http://127.0.0.1:3000\"\nDEFAULT_POLL_INTERVAL_MS = 1000\nSYSEX_MANUFACTURER_ID = 0x7D  # ID para uso educativo/desarrollo\n_FIRST_TARGETS = {\"automix-first\", \"automix_next\", \"automix-add-next\", \"playlist-first\"}\n# ── Control de ventana Mixxx (skip_next via Shift+F10) ────────────────────────\n_VK_SHIFT = 0x10\n_VK_F10   = 0x79\n_KEYEVENTF_KEYUP = 0x0002\n_INPUT_KEYBOARD  = 1\nclass _KEYBDINPUT(ctypes.Structure):",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_POLL_INTERVAL_MS",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "DEFAULT_POLL_INTERVAL_MS = 1000\nSYSEX_MANUFACTURER_ID = 0x7D  # ID para uso educativo/desarrollo\n_FIRST_TARGETS = {\"automix-first\", \"automix_next\", \"automix-add-next\", \"playlist-first\"}\n# ── Control de ventana Mixxx (skip_next via Shift+F10) ────────────────────────\n_VK_SHIFT = 0x10\n_VK_F10   = 0x79\n_KEYEVENTF_KEYUP = 0x0002\n_INPUT_KEYBOARD  = 1\nclass _KEYBDINPUT(ctypes.Structure):\n    _fields_ = [",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "SYSEX_MANUFACTURER_ID",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "SYSEX_MANUFACTURER_ID = 0x7D  # ID para uso educativo/desarrollo\n_FIRST_TARGETS = {\"automix-first\", \"automix_next\", \"automix-add-next\", \"playlist-first\"}\n# ── Control de ventana Mixxx (skip_next via Shift+F10) ────────────────────────\n_VK_SHIFT = 0x10\n_VK_F10   = 0x79\n_KEYEVENTF_KEYUP = 0x0002\n_INPUT_KEYBOARD  = 1\nclass _KEYBDINPUT(ctypes.Structure):\n    _fields_ = [\n        (\"wVk\",         ctypes.c_ushort),",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "_FIRST_TARGETS",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "_FIRST_TARGETS = {\"automix-first\", \"automix_next\", \"automix-add-next\", \"playlist-first\"}\n# ── Control de ventana Mixxx (skip_next via Shift+F10) ────────────────────────\n_VK_SHIFT = 0x10\n_VK_F10   = 0x79\n_KEYEVENTF_KEYUP = 0x0002\n_INPUT_KEYBOARD  = 1\nclass _KEYBDINPUT(ctypes.Structure):\n    _fields_ = [\n        (\"wVk\",         ctypes.c_ushort),\n        (\"wScan\",       ctypes.c_ushort),",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "_VK_SHIFT",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "_VK_SHIFT = 0x10\n_VK_F10   = 0x79\n_KEYEVENTF_KEYUP = 0x0002\n_INPUT_KEYBOARD  = 1\nclass _KEYBDINPUT(ctypes.Structure):\n    _fields_ = [\n        (\"wVk\",         ctypes.c_ushort),\n        (\"wScan\",       ctypes.c_ushort),\n        (\"dwFlags\",     ctypes.c_ulong),\n        (\"time\",        ctypes.c_ulong),",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "_KEYEVENTF_KEYUP",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_companion",
+        "description": "backend-python.mixxx_companion",
+        "peekOfCode": "_KEYEVENTF_KEYUP = 0x0002\n_INPUT_KEYBOARD  = 1\nclass _KEYBDINPUT(ctypes.Structure):\n    _fields_ = [\n        (\"wVk\",         ctypes.c_ushort),\n        (\"wScan\",       ctypes.c_ushort),\n        (\"dwFlags\",     ctypes.c_ulong),\n        (\"time\",        ctypes.c_ulong),\n        (\"dwExtraInfo\", ctypes.c_ulong),\n    ]",
+        "detail": "backend-python.mixxx_companion",
+        "documentation": {}
+    },
+    {
+        "label": "ensure_mixxx_db",
+        "kind": 2,
+        "importPath": "backend-python.mixxx_db_init",
+        "description": "backend-python.mixxx_db_init",
+        "peekOfCode": "def ensure_mixxx_db(db_path: str | Path) -> bool:\n    \"\"\"\n    If *db_path* does not exist, create it with the full Mixxx-compatible\n    schema (up to rev 40) and seed the Auto DJ playlist (id=1).\n    Returns True if the file was created, False if it already existed.\n    \"\"\"\n    path = Path(db_path)\n    if path.exists():\n        return False\n    # Make sure parent directories exist",
+        "detail": "backend-python.mixxx_db_init",
+        "documentation": {}
+    },
+    {
+        "label": "_SCHEMA_VERSION",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_db_init",
+        "description": "backend-python.mixxx_db_init",
+        "peekOfCode": "_SCHEMA_VERSION = 40\n# ── SQL statements (based on Mixxx res/schema.xml revisions 1-40) ─────────────\n_CREATE_TABLES = \"\"\"\n-- ============================\n-- rev 1 — base schema\n-- ============================\nCREATE TABLE IF NOT EXISTS settings (\n    name  TEXT UNIQUE NOT NULL,\n    value TEXT,\n    locked  INTEGER DEFAULT 0,",
+        "detail": "backend-python.mixxx_db_init",
+        "documentation": {}
+    },
+    {
+        "label": "_CREATE_TABLES",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_db_init",
+        "description": "backend-python.mixxx_db_init",
+        "peekOfCode": "_CREATE_TABLES = \"\"\"\n-- ============================\n-- rev 1 — base schema\n-- ============================\nCREATE TABLE IF NOT EXISTS settings (\n    name  TEXT UNIQUE NOT NULL,\n    value TEXT,\n    locked  INTEGER DEFAULT 0,\n    hidden  INTEGER DEFAULT 0\n);",
+        "detail": "backend-python.mixxx_db_init",
+        "documentation": {}
+    },
+    {
+        "label": "_SEED_AUTO_DJ",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_db_init",
+        "description": "backend-python.mixxx_db_init",
+        "peekOfCode": "_SEED_AUTO_DJ = \"\"\"\nINSERT OR IGNORE INTO Playlists (id, name, position, hidden, date_created, date_modified, locked)\nVALUES (1, 'Auto DJ', 0, 1, datetime('now'), datetime('now'), 0);\n\"\"\"\n_SET_SCHEMA_VERSION = \"\"\"\nINSERT OR REPLACE INTO settings (name, value) VALUES ('mixxx.db.version', ?);\n\"\"\"\ndef ensure_mixxx_db(db_path: str | Path) -> bool:\n    \"\"\"\n    If *db_path* does not exist, create it with the full Mixxx-compatible",
+        "detail": "backend-python.mixxx_db_init",
+        "documentation": {}
+    },
+    {
+        "label": "_SET_SCHEMA_VERSION",
+        "kind": 5,
+        "importPath": "backend-python.mixxx_db_init",
+        "description": "backend-python.mixxx_db_init",
+        "peekOfCode": "_SET_SCHEMA_VERSION = \"\"\"\nINSERT OR REPLACE INTO settings (name, value) VALUES ('mixxx.db.version', ?);\n\"\"\"\ndef ensure_mixxx_db(db_path: str | Path) -> bool:\n    \"\"\"\n    If *db_path* does not exist, create it with the full Mixxx-compatible\n    schema (up to rev 40) and seed the Auto DJ playlist (id=1).\n    Returns True if the file was created, False if it already existed.\n    \"\"\"\n    path = Path(db_path)",
+        "detail": "backend-python.mixxx_db_init",
+        "documentation": {}
+    },
+    {
+        "label": "ScanProgress",
+        "kind": 6,
+        "importPath": "backend-python.music_index",
+        "description": "backend-python.music_index",
+        "peekOfCode": "class ScanProgress:\n    processed: int = 0\n    new: int = 0\n    modified: int = 0\n    deleted: int = 0\n    unchanged: int = 0\ndef utc_now_iso() -> str:\n    return datetime.now(timezone.utc).isoformat()\ndef normalize_path(path: Path) -> str:\n    return str(path.expanduser().resolve())",
+        "detail": "backend-python.music_index",
+        "documentation": {}
+    },
+    {
+        "label": "MusicIndexService",
+        "kind": 6,
+        "importPath": "backend-python.music_index",
+        "description": "backend-python.music_index",
+        "peekOfCode": "class MusicIndexService:\n    def __init__(self, db_path: Path):\n        self._db_path = db_path\n        self._db_path.parent.mkdir(parents=True, exist_ok=True)\n        self._ensure_schema()\n    def _connect(self) -> sqlite3.Connection:\n        connection = sqlite3.connect(self._db_path, check_same_thread=False)\n        connection.row_factory = sqlite3.Row\n        connection.execute(\"PRAGMA journal_mode = WAL;\")\n        connection.execute(\"PRAGMA synchronous = NORMAL;\")",
+        "detail": "backend-python.music_index",
+        "documentation": {}
+    },
+    {
+        "label": "utc_now_iso",
+        "kind": 2,
+        "importPath": "backend-python.music_index",
+        "description": "backend-python.music_index",
+        "peekOfCode": "def utc_now_iso() -> str:\n    return datetime.now(timezone.utc).isoformat()\ndef normalize_path(path: Path) -> str:\n    return str(path.expanduser().resolve())\nclass MusicIndexService:\n    def __init__(self, db_path: Path):\n        self._db_path = db_path\n        self._db_path.parent.mkdir(parents=True, exist_ok=True)\n        self._ensure_schema()\n    def _connect(self) -> sqlite3.Connection:",
+        "detail": "backend-python.music_index",
+        "documentation": {}
+    },
+    {
+        "label": "normalize_path",
+        "kind": 2,
+        "importPath": "backend-python.music_index",
+        "description": "backend-python.music_index",
+        "peekOfCode": "def normalize_path(path: Path) -> str:\n    return str(path.expanduser().resolve())\nclass MusicIndexService:\n    def __init__(self, db_path: Path):\n        self._db_path = db_path\n        self._db_path.parent.mkdir(parents=True, exist_ok=True)\n        self._ensure_schema()\n    def _connect(self) -> sqlite3.Connection:\n        connection = sqlite3.connect(self._db_path, check_same_thread=False)\n        connection.row_factory = sqlite3.Row",
+        "detail": "backend-python.music_index",
+        "documentation": {}
+    },
+    {
+        "label": "MutagenFile",
+        "kind": 5,
+        "importPath": "backend-python.music_index",
+        "description": "backend-python.music_index",
+        "peekOfCode": "MutagenFile = _load_mutagen_file()\nDEFAULT_EXTENSIONS = {\".mp3\", \".flac\", \".m4a\", \".mp4\", \".aac\", \".wav\", \".ogg\", \".wma\"}\nDEFAULT_LIMIT = 100\nMAX_LIMIT = 500\nMAX_CHANGES_LIMIT = 5_000\n@dataclass\nclass ScanProgress:\n    processed: int = 0\n    new: int = 0\n    modified: int = 0",
+        "detail": "backend-python.music_index",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_EXTENSIONS",
+        "kind": 5,
+        "importPath": "backend-python.music_index",
+        "description": "backend-python.music_index",
+        "peekOfCode": "DEFAULT_EXTENSIONS = {\".mp3\", \".flac\", \".m4a\", \".mp4\", \".aac\", \".wav\", \".ogg\", \".wma\"}\nDEFAULT_LIMIT = 100\nMAX_LIMIT = 500\nMAX_CHANGES_LIMIT = 5_000\n@dataclass\nclass ScanProgress:\n    processed: int = 0\n    new: int = 0\n    modified: int = 0\n    deleted: int = 0",
+        "detail": "backend-python.music_index",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_LIMIT",
+        "kind": 5,
+        "importPath": "backend-python.music_index",
+        "description": "backend-python.music_index",
+        "peekOfCode": "DEFAULT_LIMIT = 100\nMAX_LIMIT = 500\nMAX_CHANGES_LIMIT = 5_000\n@dataclass\nclass ScanProgress:\n    processed: int = 0\n    new: int = 0\n    modified: int = 0\n    deleted: int = 0\n    unchanged: int = 0",
+        "detail": "backend-python.music_index",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_LIMIT",
+        "kind": 5,
+        "importPath": "backend-python.music_index",
+        "description": "backend-python.music_index",
+        "peekOfCode": "MAX_LIMIT = 500\nMAX_CHANGES_LIMIT = 5_000\n@dataclass\nclass ScanProgress:\n    processed: int = 0\n    new: int = 0\n    modified: int = 0\n    deleted: int = 0\n    unchanged: int = 0\ndef utc_now_iso() -> str:",
+        "detail": "backend-python.music_index",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_CHANGES_LIMIT",
+        "kind": 5,
+        "importPath": "backend-python.music_index",
+        "description": "backend-python.music_index",
+        "peekOfCode": "MAX_CHANGES_LIMIT = 5_000\n@dataclass\nclass ScanProgress:\n    processed: int = 0\n    new: int = 0\n    modified: int = 0\n    deleted: int = 0\n    unchanged: int = 0\ndef utc_now_iso() -> str:\n    return datetime.now(timezone.utc).isoformat()",
+        "detail": "backend-python.music_index",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    for i in range(len(value)):\n        yield i\ndef _object_keys(value):\n    for key in value:\n        yield key\ndef _is_array(value):",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "download_songs",
+        "kind": 2,
+        "importPath": "download_songs",
+        "description": "download_songs",
+        "peekOfCode": "def download_songs(output_dir: str, audio_only: bool = False) -> None:\n    os.makedirs(output_dir, exist_ok=True)\n    # Plantilla del nombre de archivo: \"01 - Artista - Cancion.mp4\"\n    outtmpl = os.path.join(output_dir, \"%(autonumber)02d - %(artist,uploader)s - %(title)s.%(ext)s\")\n    base_opts = {\n        \"outtmpl\": outtmpl,\n        \"default_search\": \"ytsearch1\",  # busca en YouTube y toma el primer resultado\n        \"noplaylist\": True,\n        \"quiet\": False,\n        \"no_warnings\": False,",
+        "detail": "download_songs",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "download_songs",
+        "description": "download_songs",
+        "peekOfCode": "def main():\n    parser = argparse.ArgumentParser(description=\"Descarga 50 canciones de YouTube en MP4\")\n    parser.add_argument(\n        \"--output\", \"-o\",\n        default=os.path.join(os.path.dirname(os.path.abspath(__file__)), \"canciones\"),\n        help=\"Carpeta donde guardar las descargas (default: ./canciones)\",\n    )\n    parser.add_argument(\n        \"--audio-only\", \"-a\",\n        action=\"store_true\",",
+        "detail": "download_songs",
+        "documentation": {}
+    },
+    {
+        "label": "SONGS",
+        "kind": 5,
+        "importPath": "download_songs",
+        "description": "download_songs",
+        "peekOfCode": "SONGS = [\n    (\"Bohemian Rhapsody\", \"Queen\"),\n    (\"Billie Jean\", \"Michael Jackson\"),\n    (\"Lose Yourself\", \"Eminem\"),\n    (\"One\", \"Metallica\"),\n    (\"No Woman, No Cry\", \"Bob Marley\"),\n    (\"Take Five\", \"Dave Brubeck\"),\n    (\"Respect\", \"Aretha Franklin\"),\n    (\"Blue Monday\", \"New Order\"),\n    (\"La Bamba\", \"Ritchie Valens\"),",
+        "detail": "download_songs",
+        "documentation": {}
+    },
+    {
+        "label": "ServiceRuntime",
+        "kind": 6,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "class ServiceRuntime:\n    def __init__(self) -> None:\n        self.services: list[ServiceDescriptor] = []\n    def start(self) -> tuple[bool, str]:\n        self.stop()\n        _free_managed_ports()\n        python_env = {\n            'MUSIC_AUTO_SCAN_ON_START': 'true',\n        }\n        node_env = {",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "DesktopAdminApp",
+        "kind": 6,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "class DesktopAdminApp:\n    def __init__(self, runtime: ServiceRuntime) -> None:\n        if tk is None or ttk is None or filedialog is None or messagebox is None:\n            raise RuntimeError('Tkinter no esta disponible en este entorno.')\n        self.runtime = runtime\n        self.root = tk.Tk()\n        self.root.title('Python Music Admin')\n        self.root.geometry('1100x800')\n        self.root.minsize(1024, 768)\n        self.root.configure(bg='#0d1d11')",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "def main() -> int:\n    if tk is None or ttk is None or filedialog is None or messagebox is None:\n        print('Tkinter no esta disponible. Instala Tk para usar la interfaz desktop.')\n        return 1\n    runtime = ServiceRuntime()\n    ok, detail = runtime.start()\n    if not ok:\n        runtime.stop()\n        print(f'[ERROR] {detail}')\n        print('Revisa los logs en .runtime/logs para mas detalle.')",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_DIR",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "ROOT_DIR = Path(__file__).resolve().parent\nLOG_DIR = ROOT_DIR / '.runtime' / 'logs'\nLOG_DIR.mkdir(parents=True, exist_ok=True)\nCREATE_NO_WINDOW = getattr(subprocess, 'CREATE_NO_WINDOW', 0)\nMANAGED_PORTS = (8000, 3000, 5173, 5174)\ndef _detect_lan_host_fallback() -> str:\n    \"\"\"Obtiene una IP privada local para compartir el frontend en la red LAN.\"\"\"\n    try:\n        with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:\n            sock.connect(('8.8.8.8', 80))",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "LOG_DIR",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "LOG_DIR = ROOT_DIR / '.runtime' / 'logs'\nLOG_DIR.mkdir(parents=True, exist_ok=True)\nCREATE_NO_WINDOW = getattr(subprocess, 'CREATE_NO_WINDOW', 0)\nMANAGED_PORTS = (8000, 3000, 5173, 5174)\ndef _detect_lan_host_fallback() -> str:\n    \"\"\"Obtiene una IP privada local para compartir el frontend en la red LAN.\"\"\"\n    try:\n        with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:\n            sock.connect(('8.8.8.8', 80))\n            candidate = sock.getsockname()[0]",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "CREATE_NO_WINDOW",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "CREATE_NO_WINDOW = getattr(subprocess, 'CREATE_NO_WINDOW', 0)\nMANAGED_PORTS = (8000, 3000, 5173, 5174)\ndef _detect_lan_host_fallback() -> str:\n    \"\"\"Obtiene una IP privada local para compartir el frontend en la red LAN.\"\"\"\n    try:\n        with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:\n            sock.connect(('8.8.8.8', 80))\n            candidate = sock.getsockname()[0]\n        parsed = ipaddress.ip_address(candidate)\n        if parsed.is_private:",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "MANAGED_PORTS",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "MANAGED_PORTS = (8000, 3000, 5173, 5174)\ndef _detect_lan_host_fallback() -> str:\n    \"\"\"Obtiene una IP privada local para compartir el frontend en la red LAN.\"\"\"\n    try:\n        with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:\n            sock.connect(('8.8.8.8', 80))\n            candidate = sock.getsockname()[0]\n        parsed = ipaddress.ip_address(candidate)\n        if parsed.is_private:\n            return candidate",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "LOCAL_STATIC_HOST",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "LOCAL_STATIC_HOST = os.getenv('APP_LAN_HOST', '').strip() or _detect_lan_host_fallback()\nFRONTEND_BIND_HOST = os.getenv('FRONTEND_BIND_HOST', '').strip() or (\n    '0.0.0.0' if LOCAL_STATIC_HOST != '127.0.0.1' else '127.0.0.1'\n)\nPYTHON_BASE = 'http://127.0.0.1:8000'\nNODE_BASE = 'http://127.0.0.1:3000'\nFRONT_BASE = f'http://{LOCAL_STATIC_HOST}:5173'\nFRONT_HEALTHCHECK_URL = 'http://127.0.0.1:5173'\nADMIN_REFRESH_INTERVAL_MS = 12_000\nTREE_REFRESH_MIN_INTERVAL_SECONDS = 30.0",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "FRONTEND_BIND_HOST",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "FRONTEND_BIND_HOST = os.getenv('FRONTEND_BIND_HOST', '').strip() or (\n    '0.0.0.0' if LOCAL_STATIC_HOST != '127.0.0.1' else '127.0.0.1'\n)\nPYTHON_BASE = 'http://127.0.0.1:8000'\nNODE_BASE = 'http://127.0.0.1:3000'\nFRONT_BASE = f'http://{LOCAL_STATIC_HOST}:5173'\nFRONT_HEALTHCHECK_URL = 'http://127.0.0.1:5173'\nADMIN_REFRESH_INTERVAL_MS = 12_000\nTREE_REFRESH_MIN_INTERVAL_SECONDS = 30.0\nServiceDescriptor = dict[str, Any]",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "PYTHON_BASE",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "PYTHON_BASE = 'http://127.0.0.1:8000'\nNODE_BASE = 'http://127.0.0.1:3000'\nFRONT_BASE = f'http://{LOCAL_STATIC_HOST}:5173'\nFRONT_HEALTHCHECK_URL = 'http://127.0.0.1:5173'\nADMIN_REFRESH_INTERVAL_MS = 12_000\nTREE_REFRESH_MIN_INTERVAL_SECONDS = 30.0\nServiceDescriptor = dict[str, Any]\nApiResult = tuple[bool, int | None, dict[str, Any]]\ndef _cmd(name: str) -> str:\n    if os.name == 'nt':",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "NODE_BASE",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "NODE_BASE = 'http://127.0.0.1:3000'\nFRONT_BASE = f'http://{LOCAL_STATIC_HOST}:5173'\nFRONT_HEALTHCHECK_URL = 'http://127.0.0.1:5173'\nADMIN_REFRESH_INTERVAL_MS = 12_000\nTREE_REFRESH_MIN_INTERVAL_SECONDS = 30.0\nServiceDescriptor = dict[str, Any]\nApiResult = tuple[bool, int | None, dict[str, Any]]\ndef _cmd(name: str) -> str:\n    if os.name == 'nt':\n        return f'{name}.cmd'",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "FRONT_BASE",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "FRONT_BASE = f'http://{LOCAL_STATIC_HOST}:5173'\nFRONT_HEALTHCHECK_URL = 'http://127.0.0.1:5173'\nADMIN_REFRESH_INTERVAL_MS = 12_000\nTREE_REFRESH_MIN_INTERVAL_SECONDS = 30.0\nServiceDescriptor = dict[str, Any]\nApiResult = tuple[bool, int | None, dict[str, Any]]\ndef _cmd(name: str) -> str:\n    if os.name == 'nt':\n        return f'{name}.cmd'\n    return name",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "FRONT_HEALTHCHECK_URL",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "FRONT_HEALTHCHECK_URL = 'http://127.0.0.1:5173'\nADMIN_REFRESH_INTERVAL_MS = 12_000\nTREE_REFRESH_MIN_INTERVAL_SECONDS = 30.0\nServiceDescriptor = dict[str, Any]\nApiResult = tuple[bool, int | None, dict[str, Any]]\ndef _cmd(name: str) -> str:\n    if os.name == 'nt':\n        return f'{name}.cmd'\n    return name\ndef _service_health_url(name: str) -> str | None:",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "ADMIN_REFRESH_INTERVAL_MS",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "ADMIN_REFRESH_INTERVAL_MS = 12_000\nTREE_REFRESH_MIN_INTERVAL_SECONDS = 30.0\nServiceDescriptor = dict[str, Any]\nApiResult = tuple[bool, int | None, dict[str, Any]]\ndef _cmd(name: str) -> str:\n    if os.name == 'nt':\n        return f'{name}.cmd'\n    return name\ndef _service_health_url(name: str) -> str | None:\n    if name == 'python':",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "TREE_REFRESH_MIN_INTERVAL_SECONDS",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "TREE_REFRESH_MIN_INTERVAL_SECONDS = 30.0\nServiceDescriptor = dict[str, Any]\nApiResult = tuple[bool, int | None, dict[str, Any]]\ndef _cmd(name: str) -> str:\n    if os.name == 'nt':\n        return f'{name}.cmd'\n    return name\ndef _service_health_url(name: str) -> str | None:\n    if name == 'python':\n        return f'{PYTHON_BASE}/api/ai/status'",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "ServiceDescriptor",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "ServiceDescriptor = dict[str, Any]\nApiResult = tuple[bool, int | None, dict[str, Any]]\ndef _cmd(name: str) -> str:\n    if os.name == 'nt':\n        return f'{name}.cmd'\n    return name\ndef _service_health_url(name: str) -> str | None:\n    if name == 'python':\n        return f'{PYTHON_BASE}/api/ai/status'\n    if name == 'node':",
+        "detail": "start_all",
+        "documentation": {}
+    },
+    {
+        "label": "ApiResult",
+        "kind": 5,
+        "importPath": "start_all",
+        "description": "start_all",
+        "peekOfCode": "ApiResult = tuple[bool, int | None, dict[str, Any]]\ndef _cmd(name: str) -> str:\n    if os.name == 'nt':\n        return f'{name}.cmd'\n    return name\ndef _service_health_url(name: str) -> str | None:\n    if name == 'python':\n        return f'{PYTHON_BASE}/api/ai/status'\n    if name == 'node':\n        return f'{NODE_BASE}/api/status'",
+        "detail": "start_all",
+        "documentation": {}
+    }
+]
